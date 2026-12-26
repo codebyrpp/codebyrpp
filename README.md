@@ -1,6 +1,6 @@
 Hi there, I'm Pavan! 👋
 ---
-- Computer Science and Engineering Undergraduate at ![@UoM](cse.uom.lk) 🇱🇰
+- Computer Science and Engineering Graduate from ![@UoM](cse.uom.lk) 🇱🇰
 - Interested in Systems
 
 Toolbox 🧰
